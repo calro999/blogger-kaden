@@ -515,16 +515,16 @@ Google検索・読者双方から最高品質の一次情報レビューとし�
     gemini_key = os.environ.get("GEMINI_API_KEY")
     if gemini_key:
         models = [
-            "gemini-2.5-flash",
-            "gemini-3.1-flash-lite",
-            "gemini-3.5-flash",
-            "gemini-3.5-flash-lite",
-            "gemini-3.6-flash",
-            "gemini-3.7-flash",
+            "gemini-4-hydrogen",
+            "gemini-4-neon",
+            "gemini-4-carbon",
+            "gemini-4-argon",
             "gemini-3.8-flash",
-            "gemini-3-flash-preview",
+            "gemini-3.7-flash",
+            "gemini-3.6-flash",
+            "gemini-3.5-flash",
             "gemini-3.1-pro-preview",
-            "gemini-flash-latest"
+            "gemini-2.5-flash"
         ]
         for model_name in models:
             try:
@@ -1102,16 +1102,16 @@ def generate_room_comment_with_llm(item):
     gemini_key = os.environ.get("GEMINI_API_KEY")
     if gemini_key:
         models = [
-            "gemini-2.5-flash",
-            "gemini-3.1-flash-lite",
-            "gemini-3.5-flash",
-            "gemini-3.5-flash-lite",
-            "gemini-3.6-flash",
-            "gemini-3.7-flash",
+            "gemini-4-hydrogen",
+            "gemini-4-neon",
+            "gemini-4-carbon",
+            "gemini-4-argon",
             "gemini-3.8-flash",
-            "gemini-2.0-flash",
-            "gemini-2.5-pro",
-            "gemini-3.1-pro"
+            "gemini-3.7-flash",
+            "gemini-3.6-flash",
+            "gemini-3.5-flash",
+            "gemini-3.1-pro-preview",
+            "gemini-2.5-flash"
         ]
         user_content = system_message + chr(10) + chr(10) + prompt
         for model_name in models:
@@ -1121,7 +1121,7 @@ def generate_room_comment_with_llm(item):
                     "contents": [{"parts": [{"text": user_content}]}],
                     "generationConfig": {"temperature": 0.85, "maxOutputTokens": 200}
                 }
-                if any(v in model_name for v in ["2.5", "3.", "3-"]):
+                if any(v in model_name for v in ["2.5", "3.", "3-", "4-"]):
                     payload["generationConfig"]["thinkingConfig"] = {"thinkingBudget": 0}
                 res = requests.post(url, json=payload, timeout=20)
                 if res.status_code == 200:
