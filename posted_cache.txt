@@ -340,3 +340,4 @@ selfshop:10000168
 keihinhonpo:10001826
 cado-shop:10000066
 plywoodfurniture:10009959
+themori:10014648
