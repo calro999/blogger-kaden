@@ -362,3 +362,4 @@ rack-kan:10098557
 numan:10000047
 lucida:10042389
 ida-online:10011263
+ekurashikan:10000121
