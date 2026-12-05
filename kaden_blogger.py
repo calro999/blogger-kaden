@@ -1216,6 +1216,9 @@ def generate_room_comment_with_llm(item):
 
 
 def post_to_rakuten_room(item_code, comment):
+    # [コレ！停止 2026-12-05] 社長指示により自動コレ！のみ停止中（記事投稿など他の処理は継続）。再開時はこの3行を削除する
+    print("[ROOM] 自動コレ！停止中のため、コレ！のみスキップします")
+    return False
     session_b64 = os.environ.get("ROOM_SESSION_B64") or os.environ.get("BLOGGER_SESSION_B64")
     
     session_file_path = None
