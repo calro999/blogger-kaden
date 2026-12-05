@@ -1,9 +1,10 @@
 name: Auto Post to Blogger
 
 on:
-  schedule:
+  # [停止 2026-12-05] 自動コレ！停止のため schedule を無効化（手動実行 workflow_dispatch は残す）
+#   schedule:
     # 日本時間 (JST) 0:00〜12:00（UTC 15:00〜03:00）の12時間で毎時2回、1日24回実行
-    - cron: '0,30 15-23,0-2 * * *'
+#     - cron: '0,30 15-23,0-2 * * *'
   workflow_dispatch:
 
 permissions:
