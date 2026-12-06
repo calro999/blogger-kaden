@@ -372,3 +372,4 @@ dmastore:10001078
 creationstore777:10006815
 importshopaqua:10010574
 furumiyashop:10000125
+bungudo:10337721
