@@ -364,3 +364,4 @@ lucida:10042389
 ida-online:10011263
 ekurashikan:10000121
 elegoods:10000128
+rikyu-pudding0601:10211453
