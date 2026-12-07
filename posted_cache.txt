@@ -376,3 +376,4 @@ bungudo:10337721
 jackery-japan:10000128
 sakuraselectshop:10001170
 lifecorner:10001705
+lukurasu:10002527
