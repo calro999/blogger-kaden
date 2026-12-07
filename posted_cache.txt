@@ -374,3 +374,4 @@ importshopaqua:10010574
 furumiyashop:10000125
 bungudo:10337721
 jackery-japan:10000128
+sakuraselectshop:10001170
