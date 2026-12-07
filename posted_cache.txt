@@ -377,3 +377,4 @@ jackery-japan:10000128
 sakuraselectshop:10001170
 lifecorner:10001705
 lukurasu:10002527
+ksk-store:10000290
