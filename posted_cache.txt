@@ -394,3 +394,4 @@ sakuraselectshop:10001167
 kurashinokoubin:10011836
 rennkou-syouji:10006982
 excitech:10000256
+kaguzaku:10007305
