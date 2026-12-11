@@ -410,3 +410,4 @@ yurifashion:10022802
 importshopaqua:10012993
 nihonnett:10022981
 wavlink:10001503
+asakaze:10000027
