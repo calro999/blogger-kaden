@@ -423,3 +423,4 @@ superdeal:10005234
 saisbi:10003961
 e-goods:10018503
 coconial:10012231
+chakasho-dina:10000386
