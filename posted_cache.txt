@@ -430,3 +430,4 @@ tenkou:10003745
 tomstore:10956636
 f252069-kusatsu:10000569
 lukurasu:10002531
+kamaya-awards:10142034
