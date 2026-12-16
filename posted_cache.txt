@@ -458,3 +458,4 @@ jinjiang:10000107
 lenosa:10000282
 kures-store:10000598
 goodfindstore:10030488
+auc-heartsystem:10000442
