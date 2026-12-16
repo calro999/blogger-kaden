@@ -457,3 +457,4 @@ tescom-japan:10000442
 jinjiang:10000107
 lenosa:10000282
 kures-store:10000598
+goodfindstore:10030488
