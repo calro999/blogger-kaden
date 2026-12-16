@@ -454,3 +454,4 @@ f410004-saga:10002557
 switchbot:10000232
 e-kitchen:10111143
 tescom-japan:10000442
+jinjiang:10000107
