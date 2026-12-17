@@ -461,3 +461,4 @@ goodfindstore:10030488
 auc-heartsystem:10000442
 wmarket:10837839
 f152137-tsubame:10000078
+la8010:10025287
