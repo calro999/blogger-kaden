@@ -474,3 +474,4 @@ tno:10004298
 bjc-shop:10001770
 u-denki:10017364
 toitoitoishop:10000044
+marubi01:10000517
