@@ -482,3 +482,4 @@ estis:10000454
 yamazenkaden:10002614
 matsucame:10071387
 takahashinamuya:10003513
+f231002-nagoya:10006700
