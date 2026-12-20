@@ -488,3 +488,4 @@ shark:10000267
 kirinkokusai:10000233
 sy-hope:10000205
 nanobig:10000856
+rennkou-syouji:10018033
