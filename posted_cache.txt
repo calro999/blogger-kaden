@@ -492,3 +492,4 @@ rennkou-syouji:10018033
 askrtech:10000944
 hompart:10008111
 dmpl:10008836
+miraifuture:10053545
