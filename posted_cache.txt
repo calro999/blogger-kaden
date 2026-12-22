@@ -502,3 +502,4 @@ cheeryshop:10000103
 aurora77:10000798
 fpdvision:10000090
 f152137-tsubame:10002441
+lukurasu:10002530
