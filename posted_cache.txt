@@ -507,3 +507,4 @@ lifeideakan:10000028
 merakihaven:10001734
 panasonic-store:10001696
 syd-shop:10005372
+r-kojima:11625533
