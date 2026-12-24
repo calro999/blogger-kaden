@@ -514,3 +514,4 @@ dabbsson:10000117
 nissoplus:10000251
 tanakastore:10000221
 e-goods:10019121
+superdeal:10002065
