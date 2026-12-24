@@ -517,3 +517,4 @@ e-goods:10019121
 superdeal:10002065
 agen-star:10000347
 twinbird:10000691
+mtgec-beauty:10002323
