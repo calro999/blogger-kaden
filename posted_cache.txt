@@ -519,3 +519,4 @@ agen-star:10000347
 twinbird:10000691
 mtgec-beauty:10002323
 bellevie-harima:10158728
+jotimei:10000140
