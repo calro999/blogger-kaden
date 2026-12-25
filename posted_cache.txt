@@ -527,3 +527,4 @@ marubi01:10000628
 pecron:10000042
 ishiinoya:10000553
 aikabussan:10000177
+askrtech:10000280
