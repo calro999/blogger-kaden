@@ -533,3 +533,4 @@ wmarket:10848737
 zozotop:10000510
 f043214-ogawara:10001310
 sanjunnikoniko:10001931
+u-denki:10026456
