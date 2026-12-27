@@ -547,3 +547,4 @@ beautyemis:10001127
 kura-styles:10003139
 f-sommelier:10048366
 f082023-hitachi:10000349
+kashima-tokeiten:10096080
