@@ -542,3 +542,4 @@ g-clover:10006517
 leeekshop:10000557
 emon-shop:10002387
 h-village:10000037
+togopower:10000108
