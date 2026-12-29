@@ -555,3 +555,4 @@ pass-baton:10001950
 tactstore:10002533
 twinbird:10000634
 kurazo:10004470
+inokoya:10528058
