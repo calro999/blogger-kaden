@@ -564,3 +564,4 @@ jxshoppu:10002810
 rennkou-syouji:10006981
 susumushoji:10000560
 f272230-kadoma:10001140
+sootune:10007962
