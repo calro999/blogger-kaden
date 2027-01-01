@@ -575,3 +575,4 @@ hotch-potch:10018379
 f132039-musashino:10000198
 gekiyasu-kagu001:10008297
 nokastore:10011983
+ekurashikan:10002494
